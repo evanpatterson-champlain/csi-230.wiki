@@ -63,7 +63,7 @@ Source used: lab 6.2, iteration
 
  * Get hash of password in order to create new account. 
 
- pass = hash randPassword
+` pass = hash randPassword`
 
 
  * If username does not exist, create a new user with generated password and use hash to set password. 
