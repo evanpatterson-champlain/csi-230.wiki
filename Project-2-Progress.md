@@ -17,7 +17,7 @@
 `else if (arg[2] == null):`
  `exit 1`
 `fi`
-
+<br/><br/>
 * Get argument for -f. 
 `for each (tag in "f:"):`
  `case tag: `
@@ -26,33 +26,33 @@
 Source used: lab 6.2, iteration
 
 
-
+<br/><br/>
 * Check to see if argument for -f is a file that exists. 
 
 `if (doesnotexist(filename)){`
  `exit 0`
 `}`
 
-
+<br/><br/>
 
 * Syntax for while loop taken from lab 6.2, iteration
 * While loop, for each email entry in file. 
 
 `for each (email in file):`
 
-
+<br/><br/>
  * Generate a random password 16 characters. 
 
  `randPassword = createRandomPassword -base64 -12`
 
  Source used: https://www.howtogeek.com/howto/30184/10-ways-to-generate-a-random-password-from-the-command-line/
 
-
+<br/><br/>
  * Get username by selecting 1st field before @ character. 
 
  `username = cut -d "@" -f 1 email`
 
-
+<br/><br/>
  * Send email containing password. 
 
  `echo "body" | mail "subject" email`
@@ -60,12 +60,12 @@ Source used: lab 6.2, iteration
  Source used for mailutils: https://linuxhint.com/bash_script_send_email/
  Source used: https://stackoverflow.com/questions/5155923/sending-a-mail-from-a-linux-shell-script
 
-
+<br/><br/>
  * Get hash of password in order to create new account. 
 
 ` pass = hash randPassword`
 
-
+<br/><br/>
  * If username does not exist, create a new user with generated password and use hash to set password. 
 
  `__if (user does not exist):__`
@@ -73,7 +73,7 @@ Source used: lab 6.2, iteration
 
  Source used: https://www.cyberciti.biz/tips/howto-write-shell-script-to-add-user.html
 
-
+<br/><br/>
  * If username does exist, change password. 
 
  `if (user does exist):`
@@ -81,13 +81,13 @@ Source used: lab 6.2, iteration
 
  Source used: https://www.cyberciti.biz/faq/linux-set-change-password-how-to/
 
-
+<br/><br/>
  * Force the user to change password on next login. 
 
  `passwd --expire username`
 
  Source used: https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/
-
+<br/><br/>
 
 Done with while loop. 
 
