@@ -26,6 +26,7 @@ Get argument for -f.
 Source used: lab 6.2, iteration
 
 
+
 Check to see if argument for -f is a file that exists. 
 
 `if (doesnotexist(filename)){`
@@ -33,16 +34,19 @@ Check to see if argument for -f is a file that exists.
 `}`
 
 
+
 Syntax for while loop taken from lab 6.2, iteration
 While loop, for each email entry in file. 
 
 `for each (email in file):`
+
 
  Generate a random password 16 characters. 
 
  `randPassword = createRandomPassword -base64 -12`
 
  Source used: https://www.howtogeek.com/howto/30184/10-ways-to-generate-a-random-password-from-the-command-line/
+
 
  Get username by selecting 1st field before @ character. 
 
@@ -60,6 +64,7 @@ While loop, for each email entry in file.
  Get hash of password in order to create new account. 
 
  pass = hash randPassword
+
 
  If username does not exist, create a new user with generated password and use hash to set password. 
 
@@ -82,6 +87,7 @@ While loop, for each email entry in file.
  `passwd --expire username`
 
  Source used: https://www.tecmint.com/force-user-to-change-password-next-login-in-linux/
+
 
 Done with while loop. 
 
