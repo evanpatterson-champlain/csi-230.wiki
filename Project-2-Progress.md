@@ -94,6 +94,6 @@ Done with while loop.
 
 ## Chronology
 
-Code for check if root, check if arguments are valid, and get argument contents added 10/18, updated 10/21. 
-Code for generate random password written 10/20. 
-Code for while loop, mailing, new users, and password setting written 10/21, and updated 10/22. 
+* Code for check if root, check if arguments are valid, and get argument contents added 10/18, updated 10/21. 
+* Code for generate random password written 10/20. 
+* Code for while loop, mailing, new users, and password setting written 10/21, and updated 10/22. 
