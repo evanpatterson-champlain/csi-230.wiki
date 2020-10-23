@@ -3,6 +3,7 @@
 ## Pseudocode for mail.sh
 
 * All references to syntax refer to syntax of original code. 
+* Code is pseudocode, not intended to be syntactically correct. 
 
 ### Make sure is root before doing anything. 
 
